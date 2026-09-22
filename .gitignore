@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Configuration & Secrets
+.env
+.env*.local
+*.env
+!.env.example
+
+# SQLite Databases & Local Storage
+*.db
+*.sqlite
+*.sqlite3
+supermarket_ops.db
+test_supermarket.db
+
+# Pytest & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dynamically Generated Invoices & PPTX Decks
+artifacts/decks/*
+!artifacts/decks/.gitkeep
+artifacts/invoices/*
+!artifacts/invoices/.gitkeep
+*.pptx
+*.pdf
+*.png
+
+# Logs
+*.log
+
+# Editor & OS Metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
